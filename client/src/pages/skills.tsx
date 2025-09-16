@@ -1,4 +1,3 @@
-
 import { motion } from "framer-motion";
 import { useProgressBarAnimation } from "@/hooks/use-scroll-animation";
 import AnimatedBackground from "@/components/animated-background";
@@ -95,7 +94,7 @@ export default function Skills() {
   return (
     <div className="min-h-screen relative overflow-hidden" ref={elementRef}>
       <AnimatedBackground className="opacity-90" />
-      
+
       <div className="relative z-10 pt-24 pb-16">
         <div className="container mx-auto max-w-7xl px-4">
           {/* Header */}
@@ -147,15 +146,15 @@ export default function Skills() {
                           <div className="text-xs text-muted-foreground">{skill.experience}</div>
                         </div>
                       </div>
-                      
+
                       <div className="progress-bar h-3 bg-secondary rounded-full overflow-hidden">
                         <motion.div
                           initial={{ width: 0 }}
                           animate={isVisible ? { width: `${skill.percentage}%` } : {}}
                           transition={{ duration: 1.5, delay: categoryIndex * 0.2 + skillIndex * 0.1 }}
                           className={`progress-fill h-full ${
-                            category.color === 'primary' 
-                              ? 'bg-primary' 
+                            category.color === 'primary'
+                              ? 'bg-primary'
                               : `bg-${category.color}`
                           } rounded-full relative`}
                         >

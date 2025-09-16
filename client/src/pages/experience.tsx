@@ -34,24 +34,24 @@ export default function Experience() {
     },
     {
       id: 2,
-      title: "Backend Developer Intern",
-      company: "Tech Solutions Pvt Ltd",
-      location: "Remote",
+      title: "Java Full Stack Intern",
+      company: "Pentagon Space",
+      location: "Bengaluru, India",
       duration: "Jan 2024 - July 2024",
-      type: "Internship",
-      description: "Developed and maintained backend services for various client projects using Python and Django.",
+      type: "Internship Training",
+      description: "Comprehensive Java Full Stack development training program focused on enterprise application development.",
       responsibilities: [
-        "Built REST APIs for e-commerce and educational platforms",
-        "Implemented database models and migrations",
-        "Worked on payment gateway integrations",
-        "Participated in code reviews and testing processes",
-        "Documented API endpoints and technical specifications"
+        "Developed full stack web applications using Java Spring Boot",
+        "Built responsive frontend interfaces with HTML, CSS, and JavaScript",
+        "Implemented database operations with MySQL and JPA",
+        "Created RESTful APIs and integrated with frontend applications",
+        "Participated in agile development processes and code reviews"
       ],
-      technologies: ["Python", "Django", "MySQL", "Git", "Postman"],
+      technologies: ["Java", "Spring Boot", "MySQL", "HTML/CSS", "JavaScript", "Git"],
       achievements: [
-        "Successfully delivered 5+ projects",
-        "Improved code quality by 30%",
-        "Received excellent feedback from mentors"
+        "Successfully completed full stack training program",
+        "Built 3 complete web applications during training",
+        "Gained expertise in enterprise Java development"
       ],
       icon: "fas fa-code",
       color: "accent"
@@ -78,19 +78,19 @@ export default function Experience() {
       color: "green-500"
     },
     {
-      degree: "Bachelor of Computer Application (BCA)",
+      degree: "Bachelor of Science in Information Technology (BSc IT)",
       institution: "University of Calcutta",
       duration: "2018 - 2021",
       cgpa: "8.2 CGPA",
-      specialization: "Computer Programming",
-      description: "Built strong foundation in computer science fundamentals and programming languages.",
+      specialization: "Information Technology",
+      description: "Built strong foundation in information technology fundamentals and programming concepts.",
       subjects: [
         "Programming in C/C++",
-        "Object-Oriented Programming",
-        "Database Concepts",
+        "Object-Oriented Programming with Java",
+        "Database Management Systems",
         "Computer Networks",
-        "Operating Systems",
-        "Mathematics for Computing"
+        "Web Technologies",
+        "Software Engineering"
       ],
       icon: "fas fa-book",
       color: "blue-500"
