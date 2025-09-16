@@ -55,18 +55,6 @@ export default function Skills() {
       ]
     },
     {
-      title: "DevOps & Tools",
-      icon: "fas fa-tools",
-      color: "purple-500",
-      skills: [
-        { name: "Git/GitHub", percentage: 90, icon: "fab fa-github", experience: "3+ Years" },
-        { name: "Docker", percentage: 80, icon: "fab fa-docker", experience: "1+ Year" },
-        { name: "AWS", percentage: 75, icon: "fab fa-aws", experience: "1+ Year" },
-        { name: "Linux", percentage: 85, icon: "fab fa-linux", experience: "2+ Years" },
-        { name: "Nginx", percentage: 70, icon: "fas fa-server", experience: "1+ Year" }
-      ]
-    },
-    {
       title: "Additional Skills",
       icon: "fas fa-plus-circle",
       color: "yellow-500",
