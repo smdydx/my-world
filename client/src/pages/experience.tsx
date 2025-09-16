@@ -79,7 +79,7 @@ export default function Experience() {
     },
     {
       degree: "Bachelor of Science in Information Technology (BSc IT)",
-      institution: "University of Calcutta",
+      institution: "Marwari College, Ranchi",
       duration: "2018 - 2021",
       cgpa: "8.2 CGPA",
       specialization: "Information Technology",
@@ -98,13 +98,6 @@ export default function Experience() {
   ];
 
   const certifications = [
-    {
-      name: "AWS Certified Developer",
-      issuer: "Amazon Web Services",
-      date: "2024",
-      icon: "fab fa-aws",
-      color: "orange-500"
-    },
     {
       name: "Django Advanced Certification",
       issuer: "Django Software Foundation",
