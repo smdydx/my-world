@@ -100,7 +100,6 @@ export default function ExperienceSection() {
                   <p className="text-sm text-muted-foreground mb-4">
                     B.P. Poddar Institute of Management & Technology, Kolkata
                   </p>
-                  <div className="text-accent font-semibold text-sm">CGPA: 8.96</div>
                 </motion.div>
               </div>
             </div>

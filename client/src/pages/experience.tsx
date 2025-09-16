@@ -244,9 +244,6 @@ export default function Experience() {
                       <p className="text-accent font-semibold mb-2">{edu.institution}</p>
                       <div className="flex justify-between items-center">
                         <span className="text-sm text-muted-foreground">{edu.duration}</span>
-                        <span className={`bg-${edu.color}/20 text-${edu.color} px-3 py-1 rounded-full text-sm font-semibold`}>
-                          {edu.cgpa}
-                        </span>
                       </div>
                     </div>
                   </div>
