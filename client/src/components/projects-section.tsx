@@ -58,7 +58,7 @@ export default function ProjectsSection() {
       className={`relative py-20 px-4 section-fade ${isVisible ? "visible" : ""} overflow-hidden`}
     >
       {/* Animated Background */}
-      <AnimatedBackground className="opacity-40" />
+      <AnimatedBackground className="opacity-70" />
       
       <div className="container mx-auto max-w-6xl relative z-10">
         <motion.h2

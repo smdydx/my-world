@@ -48,11 +48,11 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
   return (
     <div ref={containerRef} className={`absolute inset-0 overflow-hidden ${className}`}>
       {/* Enhanced Gradient Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-background via-background/98 to-background/95" />
-      <div className="absolute inset-0 bg-gradient-radial from-primary/5 via-transparent to-accent/5" />
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-black to-gray-800" />
+      <div className="absolute inset-0 bg-gradient-radial from-primary/10 via-transparent to-accent/10" />
       
       {/* Dynamic Grid Pattern */}
-      <svg className="absolute inset-0 w-full h-full opacity-15">
+      <svg className="absolute inset-0 w-full h-full opacity-30">
         <defs>
           <pattern id="dynamicGrid" width="60" height="60" patternUnits="userSpaceOnUse">
             <path d="M 60 0 L 0 0 0 60" fill="none" stroke="hsl(217, 91%, 60%)" strokeWidth="0.3" />
@@ -94,7 +94,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
       </svg>
 
       {/* Splitting Animated Lines */}
-      <svg className="absolute inset-0 w-full h-full">
+      <svg className="absolute inset-0 w-full h-full opacity-80">
         {splittingLinePaths.map((path, index) => (
           <motion.path
             key={`splitting-line-${index}`}
