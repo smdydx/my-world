@@ -17,7 +17,7 @@ export default function Projects() {
       category: "Backend",
       description: "High-performance streaming platform backend with microservices architecture, supporting millions of users with real-time content delivery.",
       fullDescription: "Comprehensive OTT platform backend built with Django and FastAPI, featuring user authentication, content management, payment integration, analytics dashboard, and real-time streaming capabilities. Implemented caching strategies, CDN integration, and load balancing for optimal performance.",
-      image: "/api/placeholder/600/400",
+      image: "",
       technologies: ["Django", "FastAPI", "PostgreSQL", "Redis", "Docker", "AWS", "JWT", "WebSocket"],
       features: [
         "User authentication & authorization",
@@ -54,7 +54,7 @@ export default function Projects() {
       category: "API Development",
       description: "Comprehensive RESTful API suite for e-commerce platform with advanced features like inventory management, order processing, and payment integration.",
       fullDescription: "Complete e-commerce backend solution with robust APIs for product catalog, user management, shopping cart, order processing, payment gateway integration, inventory tracking, and customer support system.",
-      image: "/api/placeholder/600/400",
+      image: "",
       technologies: ["Django REST", "PostgreSQL", "Stripe API", "Celery", "Redis", "Docker"],
       features: [
         "Product catalog management",
@@ -91,7 +91,7 @@ export default function Projects() {
       category: "Machine Learning",
       description: "Advanced ML system for emotion classification in speech with 70.17% accuracy using Convolutional Neural Networks and audio processing techniques.",
       fullDescription: "Comprehensive emotion recognition system that analyzes speech patterns to identify emotions like happiness, sadness, anger, fear, and neutral states. Built with TensorFlow and deployed as a web application with real-time processing capabilities.",
-      image: "/api/placeholder/600/400",
+      image: "",
       technologies: ["Python", "TensorFlow", "Librosa", "Flask", "NumPy", "Pandas", "Scikit-learn"],
       features: [
         "Real-time emotion detection",
@@ -128,7 +128,7 @@ export default function Projects() {
       category: "Full Stack",
       description: "Comprehensive analytics platform for educational institutions with interactive data visualization and performance tracking capabilities.",
       fullDescription: "Full-stack web application providing detailed analytics for educational institutions, featuring student performance tracking, course analytics, engagement metrics, and predictive insights for improving learning outcomes.",
-      image: "/api/placeholder/600/400",
+      image: "",
       technologies: ["Flask", "React.js", "Chart.js", "MySQL", "Bootstrap", "D3.js"],
       features: [
         "Student performance analytics",
@@ -165,7 +165,7 @@ export default function Projects() {
       category: "Full Stack",
       description: "Complete restaurant management solution with POS system, inventory management, staff scheduling, and customer relationship management.",
       fullDescription: "Comprehensive restaurant management platform featuring point-of-sale system, inventory tracking, menu management, staff scheduling, customer orders, payment processing, and detailed analytics for restaurant operations.",
-      image: "/api/placeholder/600/400",
+      image: "",
       technologies: ["Django", "React.js", "PostgreSQL", "Stripe", "WebSocket", "Redis"],
       features: [
         "Point of Sale (POS) system",
@@ -202,7 +202,7 @@ export default function Projects() {
       category: "Backend",
       description: "HIPAA-compliant healthcare API platform for patient management, appointment scheduling, and medical record handling with advanced security.",
       fullDescription: "Secure healthcare backend platform providing APIs for patient management, appointment scheduling, electronic health records, billing integration, and telemedicine support. Built with strict security compliance and data protection measures.",
-      image: "/api/placeholder/600/400",
+      image: "",
       technologies: ["FastAPI", "PostgreSQL", "JWT", "Celery", "Docker", "AWS", "Redis"],
       features: [
         "Patient management system",
