@@ -13,11 +13,11 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: "OTT Platform Backend",
+      title: "Gaming Platform Backend",
       category: "Backend",
-      description: "High-performance streaming platform backend with microservices architecture, supporting millions of users with real-time content delivery.",
-      fullDescription: "Comprehensive OTT platform backend built with Django and FastAPI, featuring user authentication, content management, payment integration, analytics dashboard, and real-time streaming capabilities. Implemented caching strategies, CDN integration, and load balancing for optimal performance.",
-      image: "",
+      description: "High-performance gaming platform backend with microservices architecture, supporting multiplayer gaming and real-time interactions.",
+      fullDescription: "Comprehensive gaming platform backend built with Django and FastAPI, featuring user authentication, game management, payment integration, leaderboards, and real-time multiplayer capabilities. Implemented caching strategies, CDN integration, and load balancing for optimal performance.",
+      image: "/attached_assets/generated_images/Gaming_setup_desktop_e9c270ac.png",
       technologies: ["Django", "FastAPI", "PostgreSQL", "Redis", "Docker", "AWS", "JWT", "WebSocket"],
       features: [
         "User authentication & authorization",
