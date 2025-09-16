@@ -95,17 +95,17 @@ export default function Skills() {
     <div className="min-h-screen relative overflow-hidden" ref={elementRef}>
       <AnimatedBackground className="opacity-90" />
 
-      <div className="relative z-10 pt-24 pb-16">
-        <div className="container mx-auto max-w-7xl px-4">
+      <div className="relative z-10 pt-20 md:pt-24 pb-20 main-content">
+        <div className="container mx-auto max-w-7xl px-4 md:px-6">
           {/* Header */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-16"
+            className="text-center mb-8 md:mb-16"
           >
-            <h1 className="text-4xl md:text-6xl font-bold mb-4 gradient-text">Technical Skills</h1>
-            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+            <h1 className="text-2xl md:text-4xl lg:text-6xl font-bold mb-4 gradient-text">Technical Skills</h1>
+            <p className="text-sm md:text-xl text-muted-foreground max-w-3xl mx-auto px-4">
               Comprehensive overview of my technical expertise and proficiency levels
             </p>
           </motion.div>
@@ -120,34 +120,34 @@ export default function Skills() {
                 transition={{ duration: 0.6, delay: categoryIndex * 0.1 }}
                 className="bg-card p-8 rounded-lg border border-border card-hover"
               >
-                <div className="flex items-center mb-8">
-                  <div className={`p-3 rounded-lg bg-${category.color}/20 mr-4`}>
-                    <i className={`${category.icon} text-2xl text-${category.color}`}></i>
+                <div className="flex items-center mb-6 md:mb-8">
+                  <div className={`p-2 md:p-3 rounded-lg bg-${category.color}/20 mr-3 md:mr-4`}>
+                    <i className={`${category.icon} text-lg md:text-2xl text-${category.color}`}></i>
                   </div>
-                  <h2 className="text-2xl font-bold gradient-text">{category.title}</h2>
+                  <h2 className="text-lg md:text-2xl font-bold gradient-text">{category.title}</h2>
                 </div>
 
-                <div className="grid lg:grid-cols-2 gap-6">
+                <div className="grid md:grid-cols-2 gap-4 md:gap-6">
                   {category.skills.map((skill, skillIndex) => (
                     <motion.div
                       key={skill.name}
                       initial={{ opacity: 0, x: -20 }}
                       animate={isVisible ? { opacity: 1, x: 0 } : {}}
                       transition={{ duration: 0.4, delay: categoryIndex * 0.1 + skillIndex * 0.05 }}
-                      className="bg-background/50 p-6 rounded-lg border border-border/50"
+                      className="bg-background/50 p-3 md:p-6 rounded-lg border border-border/50"
                     >
-                      <div className="flex items-center justify-between mb-3">
-                        <div className="flex items-center space-x-3">
-                          <i className={`${skill.icon} text-lg ${category.color === 'primary' ? 'text-primary' : `text-${category.color}`}`}></i>
-                          <span className="font-semibold">{skill.name}</span>
+                      <div className="flex items-center justify-between mb-2 md:mb-3">
+                        <div className="flex items-center space-x-2 md:space-x-3">
+                          <i className={`${skill.icon} text-sm md:text-lg ${category.color === 'primary' ? 'text-primary' : `text-${category.color}`}`}></i>
+                          <span className="font-semibold text-sm md:text-base">{skill.name}</span>
                         </div>
                         <div className="text-right">
-                          <div className="font-bold">{skill.percentage}%</div>
-                          <div className="text-xs text-muted-foreground">{skill.experience}</div>
+                          <div className="font-bold text-sm md:text-base">{skill.percentage}%</div>
+                          <div className="text-xs text-muted-foreground hidden md:block">{skill.experience}</div>
                         </div>
                       </div>
 
-                      <div className="progress-bar h-3 bg-secondary rounded-full overflow-hidden">
+                      <div className="progress-bar h-2 md:h-3 bg-secondary rounded-full overflow-hidden">
                         <motion.div
                           initial={{ width: 0 }}
                           animate={isVisible ? { width: `${skill.percentage}%` } : {}}
@@ -175,8 +175,8 @@ export default function Skills() {
             transition={{ duration: 0.6, delay: 0.8 }}
             className="mb-16"
           >
-            <h2 className="text-3xl font-bold mb-12 text-center gradient-text">Development Tools</h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6">
+            <h2 className="text-xl md:text-3xl font-bold mb-8 md:mb-12 text-center gradient-text">Development Tools</h2>
+            <div className="grid grid-cols-4 md:grid-cols-4 lg:grid-cols-8 gap-3 md:gap-6">
               {tools.map((tool, index) => (
                 <motion.div
                   key={tool.name}
@@ -184,12 +184,12 @@ export default function Skills() {
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={isVisible ? { opacity: 1, scale: 1 } : {}}
                   transition={{ duration: 0.4, delay: 1 + index * 0.05 }}
-                  className="bg-card p-6 rounded-lg border border-border card-hover text-center group"
+                  className="bg-card p-3 md:p-6 rounded-lg border border-border card-hover text-center group"
                 >
-                  <div className={`text-3xl ${tool.color} mb-3 group-hover:scale-110 transition-transform`}>
+                  <div className={`text-xl md:text-3xl ${tool.color} mb-2 md:mb-3 group-hover:scale-110 transition-transform`}>
                     <i className={tool.icon}></i>
                   </div>
-                  <div className="text-sm font-medium">{tool.name}</div>
+                  <div className="text-xs md:text-sm font-medium">{tool.name}</div>
                 </motion.div>
               ))}
             </div>
@@ -202,28 +202,28 @@ export default function Skills() {
             transition={{ duration: 0.6, delay: 1.2 }}
             className="bg-card p-8 rounded-lg border border-border card-hover"
           >
-            <h2 className="text-2xl font-bold mb-8 text-center gradient-text">Skills Overview</h2>
-            <div className="grid md:grid-cols-3 gap-8 text-center">
-              <div className="space-y-4">
-                <div className="text-4xl text-primary">
+            <h2 className="text-lg md:text-2xl font-bold mb-6 md:mb-8 text-center gradient-text">Skills Overview</h2>
+            <div className="grid md:grid-cols-3 gap-6 md:gap-8 text-center">
+              <div className="space-y-3 md:space-y-4">
+                <div className="text-2xl md:text-4xl text-primary">
                   <i className="fas fa-trophy"></i>
                 </div>
-                <h3 className="text-xl font-semibold">Expert Level</h3>
-                <p className="text-muted-foreground">Python, Django, PostgreSQL, API Development</p>
+                <h3 className="text-base md:text-xl font-semibold">Expert Level</h3>
+                <p className="text-sm md:text-base text-muted-foreground">Python, Django, PostgreSQL, API Development</p>
               </div>
-              <div className="space-y-4">
-                <div className="text-4xl text-accent">
+              <div className="space-y-3 md:space-y-4">
+                <div className="text-2xl md:text-4xl text-accent">
                   <i className="fas fa-star"></i>
                 </div>
-                <h3 className="text-xl font-semibold">Advanced Level</h3>
-                <p className="text-muted-foreground">FastAPI, React.js, JavaScript, System Design</p>
+                <h3 className="text-base md:text-xl font-semibold">Advanced Level</h3>
+                <p className="text-sm md:text-base text-muted-foreground">FastAPI, React.js, JavaScript, System Design</p>
               </div>
-              <div className="space-y-4">
-                <div className="text-4xl text-green-500">
+              <div className="space-y-3 md:space-y-4">
+                <div className="text-2xl md:text-4xl text-green-500">
                   <i className="fas fa-seedling"></i>
                 </div>
-                <h3 className="text-xl font-semibold">Learning</h3>
-                <p className="text-muted-foreground">Machine Learning, Kubernetes, Microservices</p>
+                <h3 className="text-base md:text-xl font-semibold">Learning</h3>
+                <p className="text-sm md:text-base text-muted-foreground">Machine Learning, Kubernetes, Microservices</p>
               </div>
             </div>
           </motion.div>
