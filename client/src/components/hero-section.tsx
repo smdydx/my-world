@@ -105,7 +105,7 @@ export default function HeroSection() {
         >
           <motion.a
             whileHover={{ scale: 1.2, color: "hsl(217, 91%, 60%)" }}
-            href="https://linkedin.com/in/samad-alam-7bb71a250"
+            href="https://www.linkedin.com/in/samad-alam-7bb71a250"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
@@ -115,7 +115,9 @@ export default function HeroSection() {
           </motion.a>
           <motion.a
             whileHover={{ scale: 1.2, color: "hsl(217, 91%, 60%)" }}
-            href="#"
+            href="https://github.com/smdydx"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
             data-testid="link-github"
           >
@@ -123,11 +125,13 @@ export default function HeroSection() {
           </motion.a>
           <motion.a
             whileHover={{ scale: 1.2, color: "hsl(217, 91%, 60%)" }}
-            href="mailto:samadalam1216@gmail.com"
+            href="https://www.instagram.com/smdy_dx?igsh=MWdmdWp1cDF6d3F4cA=="
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors"
-            data-testid="link-email"
+            data-testid="link-instagram"
           >
-            <i className="fas fa-envelope text-xl"></i>
+            <i className="fab fa-instagram text-xl"></i>
           </motion.a>
         </motion.div>
       </div>

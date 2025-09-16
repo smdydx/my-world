@@ -144,7 +144,7 @@ export default function ContactSection() {
               <motion.a
                 whileHover={{ scale: 1.1, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                href="https://linkedin.com/in/samad-alam-7bb71a250"
+                href="https://www.linkedin.com/in/samad-alam-7bb71a250"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-blue-600/20 rounded-lg flex items-center justify-center hover:bg-blue-600/30 transition-colors"
@@ -155,7 +155,9 @@ export default function ContactSection() {
               <motion.a
                 whileHover={{ scale: 1.1, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                href="#"
+                href="https://github.com/smdydx"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-600/20 rounded-lg flex items-center justify-center hover:bg-gray-600/30 transition-colors"
                 data-testid="social-github"
               >
@@ -164,11 +166,13 @@ export default function ContactSection() {
               <motion.a
                 whileHover={{ scale: 1.1, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                href="mailto:samadalam1216@gmail.com"
-                className="w-10 h-10 bg-red-600/20 rounded-lg flex items-center justify-center hover:bg-red-600/30 transition-colors"
-                data-testid="social-email"
+                href="https://www.instagram.com/smdy_dx?igsh=MWdmdWp1cDF6d3F4cA=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-pink-600/20 rounded-lg flex items-center justify-center hover:bg-pink-600/30 transition-colors"
+                data-testid="social-instagram"
               >
-                <i className="fas fa-envelope text-red-400"></i>
+                <i className="fab fa-instagram text-pink-400"></i>
               </motion.a>
             </div>
           </motion.div>
