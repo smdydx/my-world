@@ -1,4 +1,3 @@
-
 import { motion } from "framer-motion";
 import { useEffect, useRef } from "react";
 
@@ -50,7 +49,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
       {/* Enhanced Gradient Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-black to-gray-800" />
       <div className="absolute inset-0 bg-gradient-radial from-primary/10 via-transparent to-accent/10" />
-      
+
       {/* Dynamic Grid Pattern */}
       <svg className="absolute inset-0 w-full h-full opacity-30">
         <defs>
@@ -160,7 +159,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
                   x2={`${otherPoint.x}%`}
                   y2={`${otherPoint.y}%`}
                   stroke="hsl(217, 91%, 60%)"
-                  strokeWidth="0.8"
+                  strokeWidth="1.2"
                   filter="url(#lightGlow)"
                   opacity="0"
                   animate={{
