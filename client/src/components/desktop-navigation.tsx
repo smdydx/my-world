@@ -1,12 +1,14 @@
 import { motion } from "framer-motion";
 
 export default function DesktopNavigation() {
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
+  const navItems = [
+    { href: "/", label: "Home" },
+    { href: "/about", label: "About" },
+    { href: "/experience", label: "Experience" },
+    { href: "/skills", label: "Skills" },
+    { href: "/projects", label: "Projects" },
+    { href: "/contact", label: "Contact" },
+  ];
 
   return (
     <motion.nav
@@ -20,29 +22,29 @@ export default function DesktopNavigation() {
           <motion.div
             whileHover={{ scale: 1.05 }}
             className="text-xl font-bold gradient-text cursor-pointer"
-            onClick={() => scrollToSection("hero")}
+            onClick={() => {}}
             data-testid="nav-logo"
           >
             SA
           </motion.div>
           <div className="flex space-x-8 text-sm">
-            {[
-              { label: "Home", section: "hero" },
-              { label: "About", section: "about" },
-              { label: "Experience", section: "experience" },
-              { label: "Skills", section: "skills" },
-              { label: "Projects", section: "projects" },
-              { label: "Contact", section: "contact" },
-            ].map((item) => (
-              <motion.button
-                key={item.section}
-                whileHover={{ scale: 1.05, color: "hsl(217, 91%, 60%)" }}
-                onClick={() => scrollToSection(item.section)}
-                className="hover:text-primary transition-colors"
-                data-testid={`nav-${item.section}`}
+            {navItems.map((item) => (
+              <motion.a
+                key={item.href}
+                href={item.href}
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="relative px-3 py-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+                data-testid={`nav-${item.label.toLowerCase()}`}
               >
                 {item.label}
-              </motion.button>
+                <motion.div
+                  className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary origin-left"
+                  initial={{ scaleX: 0 }}
+                  whileHover={{ scaleX: 1 }}
+                  transition={{ duration: 0.2 }}
+                />
+              </motion.a>
             ))}
           </div>
         </div>

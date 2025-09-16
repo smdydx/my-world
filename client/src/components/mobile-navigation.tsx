@@ -13,11 +13,12 @@ export default function MobileNavigation() {
   };
 
   const navItems = [
-    { label: "Home", section: "hero", icon: "fas fa-home" },
-    { label: "About", section: "about", icon: "fas fa-user" },
-    { label: "Work", section: "experience", icon: "fas fa-briefcase" },
-    { label: "Skills", section: "skills", icon: "fas fa-code" },
-    { label: "Contact", section: "contact", icon: "fas fa-envelope" },
+    { href: "/", label: "Home", icon: "fas fa-home" },
+    { href: "/about", label: "About", icon: "fas fa-user" },
+    { href: "/experience", label: "Experience", icon: "fas fa-briefcase" },
+    { href: "/skills", label: "Skills", icon: "fas fa-cogs" },
+    { href: "/projects", label: "Projects", icon: "fas fa-code" },
+    { href: "/contact", label: "Contact", icon: "fas fa-envelope" },
   ];
 
   return (
