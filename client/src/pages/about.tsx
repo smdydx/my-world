@@ -94,7 +94,7 @@ export default function About() {
                   className="bg-card p-6 rounded-lg border border-border card-hover text-center"
                 >
                   <div className="text-green-500 font-bold text-3xl mb-2">8.96</div>
-                  <div className="text-sm text-muted-foreground">MCA CGPA</div>
+                  <div className="text-sm text-muted-foreground">Master's In Computer Application</div>
                 </motion.div>
                 <motion.div
                   whileHover={{ scale: 1.05 }}
@@ -127,7 +127,7 @@ export default function About() {
                     backends with response times under 100ms and built complex data analytics tools.
                   </p>
                   <p className="leading-relaxed">
-                    With a Master's degree in Computer Applications (8.96 CGPA) and a continuous learning mindset, 
+                    With a Master's degree in Computer Applications and a continuous learning mindset, 
                     I stay updated with the latest technologies and best practices in software development.
                   </p>
                 </div>
@@ -207,7 +207,7 @@ export default function About() {
                   <i className="fas fa-graduation-cap text-primary w-6"></i>
                   <div>
                     <div className="font-semibold">Education</div>
-                    <div className="text-muted-foreground">Master of Computer Application</div>
+                    <div className="text-muted-foreground">Master's In Computer Application</div>
                   </div>
                 </div>
                 <div className="flex items-center space-x-4">

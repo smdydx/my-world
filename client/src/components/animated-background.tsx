@@ -43,10 +43,10 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
     <div ref={containerRef} className={`absolute inset-0 overflow-hidden ${className}`}>
       {/* Simplified Gradient Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-black to-gray-800" />
-      <div className="absolute inset-0 bg-gradient-radial from-primary/5 via-transparent to-accent/5" />
+      <div className="absolute inset-0 bg-gradient-radial from-primary/15 via-transparent to-accent/15" />
 
       {/* Optimized Grid Pattern */}
-      <svg className="absolute inset-0 w-full h-full opacity-20">
+      <svg className="absolute inset-0 w-full h-full opacity-50">
         <defs>
           <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
             <path d="M 60 0 L 0 0 0 60" fill="none" stroke="hsl(217, 91%, 60%)" strokeWidth="0.2" />
@@ -68,7 +68,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
       </svg>
 
       {/* Optimized Splitting Lines */}
-      <svg className="absolute inset-0 w-full h-full opacity-60">
+      <svg className="absolute inset-0 w-full h-full opacity-80">
         {splittingLinePaths.map((path, index) => (
           <motion.path
             key={`line-${index}`}
@@ -93,7 +93,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
       </svg>
 
       {/* Simplified Connection Network */}
-      <svg className="absolute inset-0 w-full h-full opacity-40">
+      <svg className="absolute inset-0 w-full h-full opacity-70">
         {connectionPoints.map((point, i) => 
           connectionPoints.slice(i + 1).map((otherPoint, j) => {
             const distance = Math.sqrt(
@@ -149,7 +149,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
       </svg>
 
       {/* Simplified Geometric Patterns */}
-      <div className="absolute inset-0 opacity-30">
+      <div className="absolute inset-0 opacity-60">
         {geometricShapes.map((shape) => (
           <motion.div
             key={`shape-${shape.id}`}
@@ -176,7 +176,7 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
       </div>
 
       {/* Reduced Floating Particles */}
-      <div className="absolute inset-0 opacity-40">
+      <div className="absolute inset-0 opacity-70">
         {Array.from({ length: 8 }).map((_, i) => (
           <motion.div
             key={`particle-${i}`}
