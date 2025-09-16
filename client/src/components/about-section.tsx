@@ -13,7 +13,7 @@ export default function AboutSection() {
     >
       {/* Animated Background */}
       <AnimatedBackground className="opacity-90" />
-      
+
       <div className="container mx-auto max-w-4xl relative z-10">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -74,7 +74,7 @@ export default function AboutSection() {
               </div>
               <div className="flex items-center">
                 <i className="fas fa-graduation-cap text-primary w-5"></i>
-                <span className="text-muted-foreground">MCA (8.96 CGPA)</span>
+                <span className="text-muted-foreground">Master of Computer Application (8.96 CGPA)</span>
               </div>
               <div className="flex items-center">
                 <i className="fas fa-code text-primary w-5"></i>

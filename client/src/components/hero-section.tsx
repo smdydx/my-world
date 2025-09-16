@@ -68,7 +68,7 @@ export default function HeroSection() {
           transition={{ duration: 0.6, delay: 1.7 }}
           className="text-sm md:text-base text-muted-foreground mb-8 max-w-2xl mx-auto"
         >
-          1+ Year Experience | Backend Specialist | Full Stack Developer
+          1+ Year Experience | Backend Specialist | Full Stack Developer | MCA (8.96 CGPA)
         </motion.p>
 
         <motion.div
