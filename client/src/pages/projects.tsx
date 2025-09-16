@@ -389,7 +389,7 @@ export default function Projects() {
                 </div>
               </motion.div>
             ))}
-          </div>
+          </motion.div>
 
           {/* Project Stats */}
           <motion.div
