@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import AnimatedBackground from "@/components/animated-background";
 
 interface ContactFormData {
   name: string;
@@ -69,9 +70,12 @@ export default function ContactSection() {
     <section
       id="contact"
       ref={elementRef}
-      className={`py-20 px-4 section-fade ${isVisible ? "visible" : ""}`}
+      className={`relative py-20 px-4 section-fade ${isVisible ? "visible" : ""} overflow-hidden`}
     >
-      <div className="container mx-auto max-w-4xl">
+      {/* Animated Background */}
+      <AnimatedBackground className="opacity-90" />
+      
+      <div className="container mx-auto max-w-4xl relative z-10">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}

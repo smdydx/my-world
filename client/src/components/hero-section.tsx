@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import profileImagePath from "@assets/IMG_20250905_194017_983_1758013750433.webp";
+import AnimatedBackground from "@/components/animated-background";
 
 export default function HeroSection() {
   const scrollToContact = () => {
@@ -18,8 +19,11 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center px-4 pt-16 md:pt-0">
-      <div className="container mx-auto text-center">
+    <section id="hero" className="relative min-h-screen flex items-center justify-center px-4 pt-16 md:pt-0 overflow-hidden">
+      {/* Animated Background */}
+      <AnimatedBackground className="opacity-90" />
+      
+      <div className="container mx-auto text-center relative z-10">
         <motion.div
           initial={{ scale: 0, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}

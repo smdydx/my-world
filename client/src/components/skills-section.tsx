@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useProgressBarAnimation } from "@/hooks/use-scroll-animation";
+import AnimatedBackground from "@/components/animated-background";
 
 export default function SkillsSection() {
   const { elementRef, isVisible } = useProgressBarAnimation();
@@ -38,9 +39,12 @@ export default function SkillsSection() {
     <section
       id="skills"
       ref={elementRef}
-      className={`py-20 px-4 section-fade ${isVisible ? "visible" : ""}`}
+      className={`relative py-20 px-4 section-fade ${isVisible ? "visible" : ""} overflow-hidden`}
     >
-      <div className="container mx-auto max-w-6xl">
+      {/* Animated Background */}
+      <AnimatedBackground className="opacity-90" />
+      
+      <div className="container mx-auto max-w-6xl relative z-10">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
