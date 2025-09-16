@@ -99,6 +99,13 @@ export default function Experience() {
 
   const certifications = [
     {
+      name: "Java Full Stack Development Certificate",
+      issuer: "Pentagon Space",
+      date: "2024",
+      icon: "fab fa-java",
+      color: "orange-500"
+    },
+    {
       name: "Django Advanced Certification",
       issuer: "Django Software Foundation",
       date: "2023",
