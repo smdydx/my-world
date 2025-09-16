@@ -20,23 +20,19 @@ export default function MobileNavigation() {
       transition={{ duration: 0.6, delay: 0.2 }}
       className="mobile-nav md:hidden"
     >
-      <div className="flex justify-around items-center py-2 px-4">
+      <div className="flex justify-around items-center">
         {navItems.map((item) => (
-          <motion.div
+          <Link
             key={item.href}
-            whileTap={{ scale: 0.95 }}
+            href={item.href}
+            className={`nav-item ${
+              location === item.href ? "active text-primary" : "text-muted-foreground hover:text-foreground"
+            }`}
+            data-testid={`mobile-nav-${item.label.toLowerCase()}`}
           >
-            <Link
-              href={item.href}
-              className={`nav-item flex flex-col items-center py-2 px-3 text-xs ${
-                location === item.href ? "text-primary" : "text-muted-foreground"
-              }`}
-              data-testid={`mobile-nav-${item.label.toLowerCase()}`}
-            >
-              <i className={`${item.icon} text-lg mb-1`}></i>
-              <span>{item.label}</span>
-            </Link>
-          </motion.div>
+            <i className={item.icon}></i>
+            <span>{item.label}</span>
+          </Link>
         ))}
       </div>
     </motion.nav>
