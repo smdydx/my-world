@@ -1,16 +1,8 @@
-import { useState } from "react";
 import { motion } from "framer-motion";
+import { Link, useLocation } from "wouter";
 
 export default function MobileNavigation() {
-  const [activeSection, setActiveSection] = useState("hero");
-
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-      setActiveSection(sectionId);
-    }
-  };
+  const [location] = useLocation();
 
   const navItems = [
     { href: "/", label: "Home", icon: "fas fa-home" },
@@ -30,18 +22,21 @@ export default function MobileNavigation() {
     >
       <div className="flex justify-around items-center py-2 px-4">
         {navItems.map((item) => (
-          <motion.button
-            key={item.section}
+          <motion.div
+            key={item.href}
             whileTap={{ scale: 0.95 }}
-            onClick={() => scrollToSection(item.section)}
-            className={`nav-item flex flex-col items-center py-2 px-3 text-xs ${
-              activeSection === item.section ? "text-primary" : "text-muted-foreground"
-            }`}
-            data-testid={`mobile-nav-${item.section}`}
           >
-            <i className={`${item.icon} text-lg mb-1`}></i>
-            <span>{item.label}</span>
-          </motion.button>
+            <Link
+              href={item.href}
+              className={`nav-item flex flex-col items-center py-2 px-3 text-xs ${
+                location === item.href ? "text-primary" : "text-muted-foreground"
+              }`}
+              data-testid={`mobile-nav-${item.label.toLowerCase()}`}
+            >
+              <i className={`${item.icon} text-lg mb-1`}></i>
+              <span>{item.label}</span>
+            </Link>
+          </motion.div>
         ))}
       </div>
     </motion.nav>
