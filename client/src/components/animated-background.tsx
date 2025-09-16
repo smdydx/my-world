@@ -148,12 +148,12 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
         ))}
       </svg>
 
-      {/* Simplified Geometric Patterns */}
+      {/* Floating Organic Shapes */}
       <div className="absolute inset-0 opacity-60">
         {geometricShapes.map((shape) => (
           <motion.div
             key={`shape-${shape.id}`}
-            className="absolute border border-primary/20"
+            className="absolute rounded-full bg-gradient-to-br from-primary/10 to-accent/10 blur-sm"
             style={{
               left: `${shape.x}%`,
               top: `${shape.y}%`,
@@ -161,38 +161,69 @@ export default function AnimatedBackground({ className = "" }: AnimatedBackgroun
               height: `${shape.size}px`,
             }}
             animate={{
-              rotate: [0, 180],
-              scale: [0.8, 1.2, 0.8],
-              opacity: [0.1, 0.3, 0.1],
+              x: [0, 30, -20, 15, 0],
+              y: [0, -25, 20, -10, 0],
+              scale: [0.6, 1.4, 0.8, 1.2, 0.6],
+              opacity: [0.2, 0.6, 0.3, 0.8, 0.2],
             }}
             transition={{
-              duration: 15,
+              duration: 12 + shape.delay * 2,
               repeat: Infinity,
-              ease: "linear",
+              ease: "easeInOut",
               delay: shape.delay,
+            }}
+          />
+        ))}
+        
+        {/* Additional Floating Particles */}
+        {Array.from({ length: 8 }).map((_, i) => (
+          <motion.div
+            key={`floating-${i}`}
+            className="absolute rounded-full bg-primary/20"
+            style={{
+              left: `${10 + (i * 12)}%`,
+              top: `${20 + Math.random() * 60}%`,
+              width: `${4 + Math.random() * 8}px`,
+              height: `${4 + Math.random() * 8}px`,
+            }}
+            animate={{
+              x: [0, 40, -30, 20, 0],
+              y: [0, -40, 30, -20, 0],
+              scale: [0.5, 1.5, 0.7, 1.3, 0.5],
+              opacity: [0.1, 0.7, 0.2, 0.9, 0.1],
+            }}
+            transition={{
+              duration: 8 + i,
+              repeat: Infinity,
+              ease: "easeInOut",
+              delay: i * 0.5,
             }}
           />
         ))}
       </div>
 
-      {/* Reduced Floating Particles */}
+      {/* Enhanced Floating Particles */}
       <div className="absolute inset-0 opacity-70">
-        {Array.from({ length: 8 }).map((_, i) => (
+        {Array.from({ length: 12 }).map((_, i) => (
           <motion.div
             key={`particle-${i}`}
-            className="absolute w-1 h-1 rounded-full bg-primary"
+            className="absolute rounded-full bg-gradient-to-r from-primary to-accent"
             style={{
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
+              width: `${2 + Math.random() * 4}px`,
+              height: `${2 + Math.random() * 4}px`,
             }}
             animate={{
-              y: [-20, -80, -20],
-              opacity: [0, 0.8, 0],
+              x: [0, 60, -40, 30, 0],
+              y: [0, -60, 40, -30, 0],
+              scale: [0.3, 1.2, 0.6, 1.5, 0.3],
+              opacity: [0.1, 0.9, 0.3, 0.8, 0.1],
             }}
             transition={{
-              duration: 12,
+              duration: 15 + Math.random() * 10,
               repeat: Infinity,
-              delay: Math.random() * 6,
+              delay: Math.random() * 8,
               ease: "easeInOut",
             }}
           />
